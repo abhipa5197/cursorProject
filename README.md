@@ -1,0 +1,2 @@
+# cursorProject
+Exploring cursor
